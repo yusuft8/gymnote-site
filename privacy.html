@@ -24,15 +24,16 @@
     <ul>
       <li><strong>Hesap bilgileri.</strong> Hesap açmak zorunda değilsin; hesapsız kullanırsan bu bilgilerin hiçbiri alınmaz. Google, Apple ya da e-postayla giriş yaptığında e-posta adresin ve hesabına verilen bir kimlik numarası kaydedilir. Google ile girişte Google'ın paylaştığı adın ve profil fotoğrafının bağlantısı da hesap kaydına eklenir. Kayıt olurken ya da Profil'de yazdığın ad, soyad ve kullanıcı adı ile Apple'ın ilk girişte paylaştığı ad da bu kayıtta tutulur. Apple ile girişte e-posta adresini gizlemeyi seçebilirsin; o zaman Apple'ın verdiği yönlendirme adresi kaydedilir.</li>
       <li><strong>Antrenman kayıtları.</strong> Antrenmanların, setlerin, ağırlıkların, tekrarların, süre ve mesafelerin, kendi eklediğin hareketler, programların ve hareket notların.</li>
-      <li><strong>Vücut ölçüleri.</strong> Girmeyi seçersen kilo, boy, bel, boyun ve kol çevresi ölçülerin ve vücut yağ oranın. Bu bilgiler sağlıkla ilgili veri sayılabilir.</li>
+      <li><strong>Vücut ölçüleri.</strong> Girmeyi seçersen kilo, boy, bel, boyun ve kol çevresi ölçülerin ve vücut yağ oranın. Bu bilgiler sağlıkla ilgili veri sayılabilir. Bulut yedeğine yalnızca <a href="acik-riza.html">açık rıza</a> verirsen eklenir; vermezsen yalnızca telefonunda kalır.</li>
+      <li><strong>Beyan kayıtları.</strong> Aydınlatma metnini okuduğunu bildirdiğin ve açık rıza verdiğin ya da vermediğin tarih, hesap kaydında tutulur.</li>
       <li><strong>Bağlantı bilgileri.</strong> Bulut yedeğine bağlanırken Supabase IP adresini ve isteklerin teknik kayıtlarını tutar. Uygulama açılırken yeni sürüm olup olmadığını Expo'ya (650 Industries, Inc.) sorar; bu sırada Expo IP adresini, telefonunun türünü ve uygulama sürümünü görür. Bu, hesapsız kullanımda da olur.</li>
     </ul>
     <p>Konumunu, rehberini, fotoğraflarını ya da reklam kimliğini almayız. Uygulamada reklam, analiz ya da takip aracı yoktur.</p>
 
     <h2>Veriler nerede saklanır</h2>
     <ul>
-      <li><strong>Telefonunda.</strong> Bütün kayıtların telefonundaki uygulama veritabanında durur. Uygulama internet olmadan da çalışır. Hesapsız kullanırsan kayıtların yalnızca burada kalır, sunucularımıza gönderilmez.</li>
-      <li><strong>Bulutta.</strong> Giriş yaptığın hesabın kayıtları, her değişiklikten birkaç saniye sonra Supabase'in (Supabase, Inc.) Frankfurt'taki (Almanya) sunucularına yedeklenir. Bu yedeği yalnızca senin hesabın okuyup değiştirebilir. Yeni bir telefonda giriş yaptığında kayıtların buradan geri yüklenir.</li>
+      <li><strong>Telefonunda.</strong> Bütün kayıtların telefonundaki uygulama veritabanında durur. Uygulama internet olmadan da çalışır. Hesapsız kullanırsan kayıtların yalnızca burada kalır, sunucularımıza gönderilmez. iPhone'unda iCloud Yedekleme açıksa Apple'ın aldığı telefon yedeğine bu kayıtlar da girer.</li>
+      <li><strong>Bulutta.</strong> Giriş yaptığın hesabın kayıtları, her değişiklikten birkaç saniye sonra Supabase'in (Supabase, Inc.) Frankfurt'taki (Almanya) sunucularına yedeklenir. Vücut ölçülerin yalnızca açık rızan varsa bu yedeğe girer. Bu yedeği yalnızca senin hesabın okuyup değiştirebilir. Yeni bir telefonda giriş yaptığında kayıtların buradan geri yüklenir.</li>
       <li><strong>Giriş hizmetleri.</strong> Girişini Google (Google LLC) ya da Apple (Apple Inc.) doğrular. Bu şirketlerin kendi gizlilik politikaları da geçerlidir.</li>
     </ul>
 
@@ -51,7 +52,7 @@
       <li>Hesabın ve bulut yedeğin, hesabını silene kadar saklanır. Hesabını sildiğinde ikisi de hemen silinir.</li>
       <li>Bulut yedeğinin üstüne yazıldığında eski hâli 14 gün boyunca günlük kopya olarak tutulur; sildiğin bir kayıt bu kopyalarda bir süre daha kalabilir. Süresi dolan kopyalar bir sonraki yedeklemede, hepsi ise hesabını sildiğinde silinir.</li>
       <li>Paylaştığın programın kodu 30 gün geçerlidir. Süresi dolan programlar yeni bir program paylaşıldığında, hepsi ise hesabını sildiğinde silinir.</li>
-      <li>Çıkış yaptığında kayıtların önce buluta yüklenir, sonra telefondan silinir. Uygulamayı silmek de telefondaki kayıtları siler.</li>
+      <li>Çıkış yaptığında kayıtların önce buluta yüklenir, sonra telefondan silinir. Vücut ölçülerine açık rıza vermediysen onlar yüklenmeden silinir; uygulama çıkıştan önce uyarır. Uygulamayı silmek de telefondaki kayıtları siler.</li>
       <li>Sağlayıcıların teknik kayıtları (loglar) kendi belirledikleri kısa sürelerin sonunda silinir.</li>
     </ul>
 
@@ -67,6 +68,7 @@
       <li>işlemeye itiraz etme ve zarara uğradıysan giderilmesini isteme,</li>
       <li>Kişisel Verileri Koruma Kurulu'na ya da AB'de bulunduğun ülkenin veri koruma otoritesine şikâyette bulunma.</li>
     </ul>
+    <p>Vücut ölçülerin için verdiğin rızayı uygulamada Profil → Hesap bölümünden istediğin an geri alabilirsin. KVKK kapsamındaki bilgilendirme: <a href="aydinlatma.html">Aydınlatma metni</a>.</p>
     <p>Başvurmak için <a href="mailto:yusuftopal14789@gmail.com">yusuftopal14789@gmail.com</a> adresine yaz. En geç 30 gün içinde yanıt veririz.</p>
 
     <h2>Çocuklar</h2>
@@ -91,15 +93,16 @@
     <ul>
       <li><strong>Account details.</strong> You don't need an account; if you use the app without one, we collect none of these. When you sign in with Google, Apple or email, we store your email address and an ID assigned to your account. With Google, the name and profile photo link Google shares are also added to your account record. The first name, last name and username you enter when signing up or in Profile, and the name Apple shares at your first sign-in, are kept there too. With Apple, you can choose to hide your email; we then store the relay address Apple gives us.</li>
       <li><strong>Workout records.</strong> Your workouts, sets, weights, reps, durations and distances, exercises you add, your programs and your exercise notes.</li>
-      <li><strong>Body measurements.</strong> If you choose to enter them: weight, height, waist, neck and arm measurements, and body fat percentage. These may count as health-related data.</li>
+      <li><strong>Body measurements.</strong> If you choose to enter them: weight, height, waist, neck and arm measurements, and body fat percentage. These may count as health-related data. They are added to the cloud backup only with your <a href="acik-riza.html#en">explicit consent</a>; without it they stay only on your phone.</li>
+      <li><strong>Declaration records.</strong> The date on which you said you had read the privacy notice, and gave or did not give explicit consent, is kept in your account record.</li>
       <li><strong>Connection data.</strong> When connecting to the cloud backup, Supabase records your IP address and technical request logs. When the app opens, it asks Expo (650 Industries, Inc.) whether there is a new version; Expo then sees your IP address, the type of your phone and the app version. This also happens without an account.</li>
     </ul>
     <p>We don't collect your location, contacts, photos or advertising ID. The app has no ads, analytics or tracking tools.</p>
 
     <h2>Where data is stored</h2>
     <ul>
-      <li><strong>On your phone.</strong> All your records live in the app's database on your phone. The app works without an internet connection. Without an account, your records stay only here and are not sent to our servers.</li>
-      <li><strong>In the cloud.</strong> A few seconds after each change, your signed-in account's records are backed up to Supabase (Supabase, Inc.) servers in Frankfurt, Germany. Only your account can read or change this backup. When you sign in on a new phone, your records are restored from it.</li>
+      <li><strong>On your phone.</strong> All your records live in the app's database on your phone. The app works without an internet connection. Without an account, your records stay only here and are not sent to our servers. If iCloud Backup is on, the backup Apple makes of your iPhone includes these records too.</li>
+      <li><strong>In the cloud.</strong> A few seconds after each change, your signed-in account's records are backed up to Supabase (Supabase, Inc.) servers in Frankfurt, Germany. Your body measurements are part of this backup only if you have given explicit consent. Only your account can read or change this backup. When you sign in on a new phone, your records are restored from it.</li>
       <li><strong>Sign-in services.</strong> Google (Google LLC) or Apple (Apple Inc.) verifies your sign-in. Their own privacy policies also apply.</li>
     </ul>
 
@@ -118,7 +121,7 @@
       <li>Your account and cloud backup are kept until you delete your account. Deleting your account removes both immediately.</li>
       <li>When your cloud backup is overwritten, its earlier state is kept as a daily copy for 14 days, so a record you delete may stay in those copies for a while. Expired copies are removed at the next backup, and all of them when you delete your account.</li>
       <li>The code of a shared program works for 30 days. Expired programs are removed when a new program is shared, and all of yours when you delete your account.</li>
-      <li>When you sign out, your records are first uploaded to the cloud and then removed from the phone. Uninstalling the app also removes the records on the phone.</li>
+      <li>When you sign out, your records are first uploaded to the cloud and then removed from the phone. Without your explicit consent, body measurements are removed without being uploaded; the app warns you before you sign out. Uninstalling the app also removes the records on the phone.</li>
       <li>Providers' technical logs are deleted after the short periods they set.</li>
     </ul>
 
@@ -134,6 +137,7 @@
       <li>object to processing, and seek compensation if you were harmed,</li>
       <li>complain to Turkey's Personal Data Protection Authority or, in the EU, your country's data protection authority.</li>
     </ul>
+    <p>You can withdraw your consent for body measurements at any time in Profile → Account. The notice required by KVKK: <a href="aydinlatma.html#en">Privacy notice</a>.</p>
     <p>To make a request, write to <a href="mailto:yusuftopal14789@gmail.com">yusuftopal14789@gmail.com</a>. We reply within 30 days.</p>
 
     <h2>Children</h2>
